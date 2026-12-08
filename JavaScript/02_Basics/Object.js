@@ -63,3 +63,21 @@ jsUser.email = "fahraj@google.com"
 
 // ham dot and Squre notetion ki help se object main values and keys add bhi kar sakte hai. (but object fress nhi hona chiye)
 
+// --------------------------------------------
+
+
+const course = {
+  course: "js Hindi",
+  Price: "1000",
+  Teacher: "Fahraj"
+}
+
+// console.log(course.Price)
+
+const {Price} = course
+const {Teacher: sir} = course
+
+// ham aise kisi bhi Obeject ko Destructure kar sakte hai jis se hame baar baar Dot Notetions ka use nhi karnaa padtaa hai. 
+
+console.log(Price);
+console.log(sir);
