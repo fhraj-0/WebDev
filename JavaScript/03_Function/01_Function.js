@@ -34,4 +34,36 @@ const sum = add(10, 5)
 // ab yhaa undifine nhi aayegaa q ki ham ne sum return  kiyaa hai. 
 
 
- 
+ function calculateCartPrice(val1, val2, ...num1){
+    return num1
+} // aise hi ham rest parameter ka use kar sakte hai. or ye array return karegaa. jis main sabhi value aa jaayegi.
+
+// console.log(calculateCartPrice(200, 400, 500, 2000))
+
+const user = {
+    username: "hitesh",
+    prices: 199
+}
+
+function handleObject(anyobject){
+    console.log(`Username is ${anyobject.username} and price is ${anyobject.price}`);
+}
+
+
+
+// handleObject(user)
+handleObject({
+    username: "sam",
+    price: 399
+})
+
+
+// ham aise hi object ko function main pass kar sakte hai.
+
+const myNewArray = [200, 400, 100, 600]
+
+function returnSecondValue(getArray){
+    return getArray[1]
+}
+
+// aise hi ham array ko function main pass kar sakte hai. or uska koi bhi value return kar sakte hai.
