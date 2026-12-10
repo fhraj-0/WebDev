@@ -79,5 +79,24 @@ const {Teacher: sir} = course
 
 // ham aise kisi bhi Obeject ko Destructure kar sakte hai jis se hame baar baar Dot Notetions ka use nhi karnaa padtaa hai. 
 
-console.log(Price);
-console.log(sir);
+// console.log(Price);
+// console.log(sir);
+
+
+/* Objects Metods
+
+
+
+
+
+
+*/
+
+
+const a = { city: "Patna", tell() { console.log(this.city); } };
+const b = { city: "Purnia" };
+
+b.say = a.tell;
+a.city = "Delhi";
+
+b.say();
