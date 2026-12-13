@@ -67,3 +67,6 @@ function returnSecondValue(getArray){
 }
 
 // aise hi ham array ko function main pass kar sakte hai. or uska koi bhi value return kar sakte hai.
+
+// *********** arrow Function *******
+

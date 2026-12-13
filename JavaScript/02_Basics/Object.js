@@ -23,13 +23,19 @@ const jsUser = {
 
   greeting: function(){
     console.log(`Hello ${this.name}`);
+    console.log(this)
   }
   // ye Object ke andar ek Funtion hai jise ham "Method" Khte hai.
   // yhaa this se ham is object ki vlues ko refrence kar sakte hai. 
+  // ham is methods ko kis or object main assine bhi kar sakte hai. uske refrence se.
 
 
 }
 
+jsUser.greeting()
+
+
+console.log(this)
 
 
 
@@ -63,6 +69,28 @@ jsUser.email = "fahraj@google.com"
 
 // ham dot and Squre notetion ki help se object main values and keys add bhi kar sakte hai. (but object fress nhi hona chiye)
 
+const regularUser = {
+    email: "some@gmail.com",
+    fullname: {
+        userfullname: {
+            firstname: "hitesh",
+            lastname: "choudhary"
+        }
+    }
+}
+
+// console.log(regularUser.fullname.userfullname.firstname);
+
+// ham aise kis deep object ke propertise ko acssec kar sakte hai.
+
+
+
+
+
+
+
+
+
 // --------------------------------------------
 
 
@@ -93,10 +121,4 @@ const {Teacher: sir} = course
 */
 
 
-const a = { city: "Patna", tell() { console.log(this.city); } };
-const b = { city: "Purnia" };
 
-b.say = a.tell;
-a.city = "Delhi";
-
-b.say();
